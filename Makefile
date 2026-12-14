@@ -41,3 +41,7 @@ uninstall:
 		if cmp -s "$$file" "$(DESTDIR)$(PREFIX)/lib/yhwh-three/$$file"; then rm "$(DESTDIR)$(PREFIX)/lib/yhwh-three/$$file"; fi; \
 	done
 	@if cmp -s share/man/man1/yhwh-three.1 "$(DESTDIR)$(PREFIX)/share/man/man1/yhwh-three.1"; then rm "$(DESTDIR)$(PREFIX)/share/man/man1/yhwh-three.1"; fi
+
+
+.PHONY: db
+db: ; @cat -- README.md
