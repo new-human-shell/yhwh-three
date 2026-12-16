@@ -20,7 +20,7 @@ The old continuously rendered Three.js scene, bloom passes, stars, projected fil
 
 ## Configuration
 
-Both interfaces use the default desktop's hierarchical shell configuration and scope rules; see [its guide](https://github.com/the-third-mountain/yhwh-el/blob/master/src/yhwh-default/README.md). Three reads `rc` then `rc.three` at each configuration location. Shared settings are inherited; later directory scopes retain precedence. Menu changes in Three append to the user `rc.three`; default menu changes still append to `rc`. They never modify directories merely visited.
+Both interfaces use the default desktop's hierarchical shell configuration and scope rules; see [its guide](https://github.com/new-human-shell/yhwh-el/blob/master/src/yhwh-default/README.md). Three reads `rc` then `rc.three` at each configuration location. Shared settings are inherited; later directory scopes retain precedence. Menu changes in Three append to the user `rc.three`; default menu changes still append to `rc`. They never modify directories merely visited.
 
 `spatial_effects=false` or `motion=0` disables effects. `spatial_strength` controls distortion (0.25–1.5, default 1). The earlier bloom/particles options are unnecessary. Existing `rc.three` shell values still load through the shared configuration parser; the former independent Three configuration parser is no longer used by the desktop.
 
